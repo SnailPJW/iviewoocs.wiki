@@ -11,7 +11,7 @@
 
 
 Ref:  
-*我是一個喜歡寫css的人, https://www.facebook.com/css3.tw/posts/376636242544457
+*我是一個喜歡寫css的人, https://www.facebook.com/css3.tw/posts/376636242544457  
 *10 tips for a better login page and process, http://www.uxforthemasses.com/login-page/  
 *PHP Secure, Advanced Login System, http://subinsb.com/php-logsys
 
